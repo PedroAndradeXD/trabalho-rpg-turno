@@ -1,3 +1,5 @@
+#include "menu.h"
+#include <locale>
 #include <iostream>
 #include <string>
 #include <vector>
@@ -168,21 +170,7 @@ public:
 };
 
 int main(){
-    //vida
-    //guerreiro 20
-    //mago 10
-    //arqueiro 15
 
-   std::vector<std::string> habilidades;
-
-    Personagem* p1 = new Mago(0, "Brenun", 50, 10, 5, {"fogo", "gelo"});
-    Personagem* inimigo = new Monstro("Slime", 20, 5, 5, {"gosma"});
-
-    Batalha batalha;
-    batalha.iniciar(p1, inimigo);
-
-    delete p1;
-    delete inimigo;
 
     return 0;
 }
