@@ -28,9 +28,8 @@ public:
     virtual void habilidadeEspecial(Personagem& alvo);
     virtual void defender();
     virtual void fugir();
-
+    virtual void receberDano(int dano);
     
-    void receberDano(int dano);
     void adicionarHabilidades(const Habilidade& h);
     int calcularDano(const Habilidade& habilidade, Personagem& alvo);
 };
